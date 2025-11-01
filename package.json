@@ -6,16 +6,27 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "seed": "ts-node ./scripts/loadDb.ts",
     "lint": "eslint"
   },
   "dependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.3"
+    "@ai-sdk/react": "^2.0.76",
+    "@datastax/astra-db-ts": "^1.1.0",
+    "ai": "^5.0.76",
+    "dotenv": "^16.4.5",
+    "langchain": "^0.1.36",
+    "next": "14.2.3",
+    "openai": "^4.41.0",
+    "puppeteer": "^19.11.1",
+    "puppeteer-core": "^24.25.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "ts-node": "^10.9.2"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/react": "19.2.2",
     "eslint": "^9",
-    "eslint-config-next": "15.5.3",
-    "@eslint/eslintrc": "^3"
+    "eslint-config-next": "15.5.3"
   }
 }
